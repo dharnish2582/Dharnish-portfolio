@@ -74,7 +74,7 @@ export default function App() {
             <footer className="border-t border-white/5 py-12 relative z-10">
               <div className="mx-auto max-w-7xl px-6 text-center md:px-12">
                 <p className="text-[10px] font-medium uppercase tracking-[0.5em] text-white/30">
-                  © 2026 Cinematic Portfolio. All Rights Reserved.
+                  © Dharnish's Portfolio, Made with ❤️
                 </p>
               </div>
             </footer>
